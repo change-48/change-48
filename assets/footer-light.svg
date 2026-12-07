@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="66" viewBox="0 0 880 66" role="img" aria-label="Alpine horizon footer">
+  <defs>
+    <clipPath id="ft-clip">
+      <rect x="0.5" y="0.5" width="879" height="65" rx="12"/>
+    </clipPath>
+    <linearGradient id="ft-sky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff9f1"/>
+      <stop offset="50%" stop-color="#f3f7fc"/>
+      <stop offset="100%" stop-color="#e4eef8"/>
+    </linearGradient>
+    <linearGradient id="ft-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a86b24" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#a86b24" stop-opacity="0.55"/>
+      <stop offset="68%" stop-color="#2868ab" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2868ab" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#ft-clip)">
+    <rect width="880" height="66" fill="url(#ft-sky)"/>
+    <path d="M0 66 L0 54 L88 46 L156 52 L232 41 L294 50 L374 44 L448 53 L528 42 L598 51 L676 39 L752 49 L824 43 L880 50 L880 66 Z"
+          fill="#c4d7ea" opacity="0.48"/>
+    <path d="M0 54 L88 46 L156 52 L232 41 L294 50 L374 44 L448 53 L528 42 L598 51 L676 39 L752 49 L824 43 L880 50"
+          fill="none" stroke="url(#ft-line)" stroke-width="1.2"/>
+    <path d="M0 66 L0 59 L132 54 L268 60 L402 52 L548 59 L696 51 L818 57 L880 55 L880 66 Z"
+          fill="#fafcff" opacity="0.78"/>
+    <text x="440" y="28" text-anchor="middle" class="mono" font-size="11" letter-spacing="0.6" fill="#495c72">
+      Keep digging into the logs  ·  change48  ·  Shandong University
+    </text>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="65" rx="12" fill="none" stroke="#d6e0ec" stroke-width="1"/>
+</svg>

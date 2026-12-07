@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="158" viewBox="0 0 432 158" role="img" aria-label="study-squad repository card">
+  <defs>
+    <linearGradient id="pc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f6fb"/>
+      <stop offset="100%" stop-color="#fafcff"/>
+    </linearGradient>
+    <linearGradient id="pc-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a86b24"/>
+      <stop offset="100%" stop-color="#a86b24" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="431" height="157" rx="14" fill="url(#pc-bg)" stroke="#d6e0ec" stroke-width="1"/>
+  <rect x="24" y="1" width="110" height="2.2" rx="1.1" fill="url(#pc-top)"/>
+
+  <!-- Eyebrow pill + arrow -->
+  <rect x="24" y="18" width="156" height="19" rx="9.5" fill="#fcf3e6" stroke="#ebd2b0" stroke-width="0.9"/>
+  <text x="102.0" y="30.8" text-anchor="middle" class="mono" font-size="9.2" font-weight="650" letter-spacing="0.4" fill="#a86b24">ORIGINAL · MULTI-AGENT</text>
+  <text x="408" y="31.5" text-anchor="end" class="mono" font-size="13" fill="#5c7086">↗</text>
+
+  <!-- Repo title -->
+  <text x="24" y="57" class="sans" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#142131">study-squad</text>
+  <text x="24" y="70" class="sans" font-size="11.5" font-weight="500" fill="#5c7086">学习陪跑团 · WorkBuddy 专家团</text>
+
+  <!-- Description -->
+  <text x="24" y="89" class="sans" font-size="12" fill="#495c72">课件归档转可引用 Markdown，刷题解答逐条标注出处，</text>
+  <text x="24" y="107" class="sans" font-size="12" fill="#495c72">错题按 D1/D3/D7/D15/D30 遗忘曲线自动排期复习。</text>
+
+  <!-- Footer -->
+  <circle cx="29" cy="132" r="4.2" fill="#2e8b57"/>
+  <text x="39" y="135.8" class="mono" font-size="10.8" font-weight="500" fill="#495c72">Shell</text>
+
+    <rect x="92" y="122" width="68" height="20" rx="5" fill="#edf3f9" stroke="#e5ecf4" stroke-width="0.8"/>
+    <text x="126.0" y="135.2" text-anchor="middle" class="mono" font-size="9.6" fill="#394d63">AI Agent</text>
+    <rect x="167" y="122" width="68" height="20" rx="5" fill="#edf3f9" stroke="#e5ecf4" stroke-width="0.8"/>
+    <text x="201.0" y="135.2" text-anchor="middle" class="mono" font-size="9.6" fill="#394d63">Markdown</text>
+    <rect x="242" y="122" width="46" height="20" rx="5" fill="#edf3f9" stroke="#e5ecf4" stroke-width="0.8"/>
+    <text x="265.0" y="135.2" text-anchor="middle" class="mono" font-size="9.6" fill="#394d63">SOP</text>
+
+  <text x="408" y="135.8" text-anchor="end" class="mono" font-size="10.3" font-weight="600" fill="#a86b24">★ 1</text>
+</svg>
