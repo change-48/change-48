@@ -1,20 +1,10 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="change48 — Shandong University · Hardware Bring-up &amp; AI Agent Workflows" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hardware-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hardware-light.svg" />
     <img alt="Arrow Lake-H Hardware Bring-up Matrix &amp; Profile Spec" src="./assets/hardware-dark.svg" width="100%" />
   </picture>
 </p>
-
----
 
 ### Featured · 精选项目
 
