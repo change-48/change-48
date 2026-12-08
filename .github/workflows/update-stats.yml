@@ -1,16 +1,20 @@
-name: Update Profile Telemetry
+name: Sync profile telemetry
 
 on:
   schedule:
-    # Daily at 02:15 UTC (10:15 UTC+8)
-    - cron: "15 2 * * *"
+    # Every 6 hours (offset off the hour to avoid GitHub's scheduler congestion)
+    - cron: "7 */6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-telemetry
+  cancel-in-progress: true
+
 jobs:
-  update-assets:
+  sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,8 +25,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate profile SVG assets
+      - name: Regenerate liquid-glass SVG assets
         env:
+          # Optional: add a repo secret named PROFILE_TOKEN (classic PAT, read:user)
+          # so private-contribution counts are included. Falls back to GITHUB_TOKEN.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_assets.py --live
 
@@ -35,5 +42,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
-          git commit -m "chore: refresh profile telemetry SVGs"
+          git commit -m "chore: sync commit telemetry"
           git push
