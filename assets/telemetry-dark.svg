@@ -116,7 +116,7 @@
 
   <!-- header -->
   <text x="46" y="52" class="mono" font-size="11" font-weight="600" letter-spacing="2" fill="#f0fff8">COMMIT MATRIX · 52W</text>
-  <text x="834" y="52" text-anchor="end" class="mono" font-size="9.8" letter-spacing="0.6" fill="#6ea893">SYNC 2026-12-08 13:15 UTC+8</text>
+  <text x="834" y="52" text-anchor="end" class="mono" font-size="9.8" letter-spacing="0.6" fill="#6ea893">SYNC 2026-12-09 02:05 UTC+8</text>
   <line x1="46" y1="62" x2="834" y2="62" stroke="#d6fff0" stroke-opacity="0.15" stroke-width="1"/>
 
   <!-- month labels -->
@@ -526,8 +526,8 @@
     <rect x="46.5" y="230.5" width="187.0" height="73.0" rx="14" fill="none" stroke="url(#tm-stroke)" stroke-width="1"/>
     <rect x="62.0" y="245.0" width="18" height="2.4" rx="1.2" fill="#8dffc9"/>
     <text x="62.0" y="263.0" class="mono" font-size="9.6" font-weight="600" letter-spacing="1" fill="#6ea893">TOTAL · 1Y</text>
-    <text x="62.0" y="291.0" class="sans" font-size="25" font-weight="700" fill="#f0fff8">191</text>
-    <text x="218.0" y="291.0" text-anchor="end" class="mono" font-size="9.6" fill="#8dffc9">contributions</text>
+    <text x="62.0" y="291.0" class="sans" font-size="25" font-weight="700" fill="#f0fff8">360</text>
+    <text x="218.0" y="291.0" text-anchor="end" class="mono" font-size="9.6" fill="#8dffc9">167 private</text>
   </g>
   <g>
     <rect x="246.0" y="230.0" width="188.0" height="74.0" rx="14" fill="url(#tm-tile)"/>
